@@ -8,7 +8,7 @@ import { defineNavbarConfig } from "vuepress-theme-plume";
 
 export const zhNavbar = defineNavbarConfig([
   { text: "首页", link: "/" },
-  {text: "博客", link: "https://yux-bao.site/blog/"},
+  { text: "博客", link: "https://www.yux-bao.icu/blog/" },
   // { text: '博客', link: '/blog/' },
   // { text: '标签', link: '/blog/tags/' },
   // { text: '归档', link: '/blog/archives/' },

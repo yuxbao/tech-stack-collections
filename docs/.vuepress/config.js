@@ -54,7 +54,7 @@ export default defineUserConfig({
       },
       author: {
         name: "Yux Bao", // 版权所有者名称
-        url: "https://yux-bao.site", // 版权所有者地址
+        url: "https://www.yux-bao.icu", // 版权所有者地址
       },
       creation: "original", // 创作方式
     },
