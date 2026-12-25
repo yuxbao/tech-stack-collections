@@ -59,7 +59,7 @@ export default defineUserConfig({
       creation: "original", // 创作方式
     },
     /* 添加您的部署域名, 有助于 SEO, 生成 sitemap */
-    hostname: "https://tech.yux-bao.site",
+    hostname: "https://tech.yux-bao.icu",
 
     /* 文档仓库配置，用于 editLink */
     docsRepo: "yuxbao/tech-stack-collections",
@@ -86,6 +86,13 @@ export default defineUserConfig({
       permalink: true, // 是否生成永久链接
       createTime: true, // 是否生成创建时间
       title: true, // 是否生成标题
+      transform(data, { relativePath }) {
+        // 新版 Plume 会把未归入文档集合的嵌套 README 识别为首页。
+        if (relativePath === "demo/README.md" || relativePath === "en/demo/README.md") {
+          delete data.pageLayout;
+        }
+        return data;
+      },
     },
 
     /* 本地搜索, 默认启用 */

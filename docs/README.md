@@ -1,5 +1,6 @@
 ---
 pageLayout: home
+title: ''
 externalLinkIcon: true
 config:
   - type: hero
